@@ -1,0 +1,25 @@
+html {
+  background: var(--page-bg);
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  color: var(--ink);
+  background: var(--page-bg);
+  height: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  background: var(--page-bg);
+  height: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 767px) {
+  h1 {
+    padding-left: 3.25rem;
+  }
+}
